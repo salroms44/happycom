@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="해피닷컴 - 컴퓨터 판매, 조립PC, 업그레이드 및 컴퓨터 수리 전문">
+  <meta name="theme-color" content="#101827">
+  <title>해피닷컴 | 컴퓨터 판매 · 수리 전문</title>
+  <style>
+    :root{--navy:#101827;--navy2:#18263b;--blue:#4b8cff;--cyan:#73d5e6;--ink:#172033;--muted:#667085;--line:#e8edf4;--bg:#f6f8fb;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans KR",sans-serif;color:var(--ink);background:#fff;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(232,237,244,.9)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px;font-weight:850;font-size:23px;letter-spacing:-1px}
+    .logo{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--blue),var(--cyan));display:grid;place-items:center;color:#fff;font-size:19px;box-shadow:0 7px 18px #4b8cff44}
+    nav{display:flex;align-items:center;gap:30px;font-size:14px;font-weight:650;color:#475467}.nav-cta{background:var(--navy);color:#fff;padding:11px 18px;border-radius:10px}
+    .hero{background:radial-gradient(ellipse at 80% 25%,#28466d 0,transparent 38%),linear-gradient(120deg,#101827,#18263b 65%,#142d43);color:#fff;overflow:hidden;position:relative}
+    .hero-inner{min-height:570px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:35px;padding-top:65px;padding-bottom:65px}
+    .eyebrow{color:#91d8f0;font-size:13px;font-weight:800;letter-spacing:2px}.hero h1{font-size:clamp(38px,5vw,62px);line-height:1.16;letter-spacing:-2.8px;margin:18px 0}.hero h1 span{color:#85c9ff}
+    .hero p{color:#c5d1e0;font-size:17px;max-width:520px;margin:0 0 30px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 21px;border-radius:11px;font-weight:750;font-size:14px;transition:.2s}.btn-primary{background:#fff;color:#142238}.btn-ghost{border:1px solid #ffffff55;color:#fff}.btn:hover{transform:translateY(-2px)}
+    .hero-art{position:relative;min-height:350px;display:grid;place-items:center}.glow{position:absolute;width:330px;height:330px;border-radius:50%;background:#4b8cff35;filter:blur(45px)}
+    .pc{position:relative;width:min(390px,100%);height:300px;display:flex;gap:15px;align-items:center;justify-content:center;transform:perspective(800px) rotateY(-9deg)}
+    .monitor{width:245px;height:190px;border:9px solid #29384d;border-bottom-width:17px;border-radius:14px;background:linear-gradient(145deg,#162d4d,#2b75a7 55%,#7dd7ed);box-shadow:0 22px 55px #0007;position:relative}
+    .monitor:before{content:"";position:absolute;inset:15px;background:linear-gradient(135deg,#8eddf0aa,transparent 55%),radial-gradient(circle at 70% 70%,#8abaff,#1c4b82);border-radius:3px}
+    .monitor:after{content:"";position:absolute;width:65px;height:12px;background:#52647b;bottom:-28px;left:82px;border-radius:0 0 8px 8px}
+    .tower{width:105px;height:240px;border:2px solid #53677e;border-radius:15px;background:linear-gradient(145deg,#26364c,#101827);box-shadow:0 20px 45px #0008;position:relative}
+    .tower:before{content:"";position:absolute;inset:15px 12px;border-radius:9px;background:radial-gradient(circle at 50% 40%,#9ae5ff 0 3px,#398dd2 5px,#182a42 45%);border:1px solid #607b98}
+    .tower:after{content:"";position:absolute;width:7px;height:7px;border-radius:50%;background:#72d9ed;bottom:13px;left:48px;box-shadow:0 0 12px #72d9ed}
+    .section{padding:92px 0}.section-soft{background:var(--bg)}.section-head{text-align:center;max-width:650px;margin:0 auto 44px}.kicker{color:#4384e8;font-size:12px;font-weight:850;letter-spacing:2px}.section h2{font-size:clamp(28px,3vw,39px);letter-spacing:-1.5px;margin:9px 0 12px}.section-head p{color:var(--muted);margin:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{padding:28px;border:1px solid var(--line);border-radius:18px;background:#fff;box-shadow:0 8px 30px #1c2b4210}.ico{width:49px;height:49px;border-radius:14px;background:#edf4ff;color:#347be0;display:grid;place-items:center;font-size:23px;margin-bottom:20px}.card h3{margin:0 0 8px;font-size:19px}.card p{margin:0;color:var(--muted);font-size:14px}.tag{display:inline-block;margin-top:18px;color:#3979d7;font-size:12px;font-weight:800}
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.feature-panel{background:linear-gradient(145deg,#eaf2ff,#f3fbff);border-radius:22px;padding:35px;min-height:320px;display:flex;flex-direction:column;justify-content:center}.feature-panel .big{font-size:66px}.feature-panel h3{font-size:23px;margin:5px 0}.feature-panel p{color:var(--muted);margin:0}.checks{display:grid;gap:14px;margin-top:25px}.check{display:flex;gap:12px;align-items:flex-start}.check b{color:#347be0}.check span{color:#566174;font-size:14px}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{border-top:3px solid #4b8cff;padding:22px 20px;background:#fff;border-radius:0 0 15px 15px}.num{font-size:12px;font-weight:850;color:#4b8cff}.step h3{margin:8px 0 5px}.step p{margin:0;color:var(--muted);font-size:14px}
+    .contact{background:linear-gradient(120deg,#111b2b,#1d3552);color:#fff;border-radius:24px;padding:48px;display:flex;align-items:center;justify-content:space-between;gap:25px}.contact p{color:#c3cfdf;margin:8px 0 0}.contact h2{font-size:32px;margin:0;letter-spacing:-1px}.contact .btn{background:#fff;color:#17263d;white-space:nowrap}
+    footer{background:#0d1522;color:#aeb9c8;padding:34px 0;font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot strong{color:#fff;font-size:16px}.notice{color:#8996a8;font-size:12px;margin-top:10px}
+    @media(max-width:800px){nav{gap:14px}nav a:not(.nav-cta){display:none}.hero-inner{grid-template-columns:1fr;min-height:auto;padding-top:75px}.hero-art{min-height:280px}.pc{transform:scale(.86)}.cards{grid-template-columns:1fr}.split{grid-template-columns:1fr;gap:30px}.steps{grid-template-columns:1fr}.section{padding:70px 0}.contact{padding:32px;display:block}.contact .btn{margin-top:23px}}
+    @media(max-width:420px){.wrap{width:min(100% - 28px,1160px)}.hero h1{font-size:38px}.hero p{font-size:15px}.brand{font-size:20px}.pc{transform:scale(.72)}.hero-art{min-height:230px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home"><span class="logo">H</span>해피닷컴</a>
+    <nav><a href="#services">서비스</a><a href="#about">소개</a><a href="#process">이용 안내</a><a class="nav-cta" href="#contact">상담 문의</a></nav>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-inner">
+      <div>
+        <div class="eyebrow">HAPPY COMPUTER · SALES & REPAIR</div>
+        <h1>컴퓨터의 시작부터<br><span>든든한 관리까지.</span></h1>
+        <p>나에게 꼭 맞는 컴퓨터 구매부터 업그레이드와 수리까지. 해피닷컴이 쉽고 믿음직하게 도와드립니다.</p>
+        <div class="actions"><a class="btn btn-primary" href="#contact">상담 문의하기&nbsp; →</a><a class="btn btn-ghost" href="#services">서비스 둘러보기</a></div>
+      </div>
+      <div class="hero-art" aria-label="컴퓨터 일러스트"><div class="glow"></div><div class="pc"><div class="monitor"></div><div class="tower"></div></div></div>
+    </div>
+  </section>
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">WHAT WE DO</div><h2>필요한 컴퓨터 서비스를 한곳에서</h2><p>사용 목적과 예산에 맞춘 합리적인 구성, 꼼꼼한 점검과 수리 서비스를 제공합니다.</p></div>
+      <div class="cards">
+        <article class="card"><div class="ico">▣</div><h3>컴퓨터 판매 · 조립PC</h3><p>사무용부터 게이밍·전문 작업용까지 사용 환경과 예산을 고려해 맞춤형 PC를 구성합니다.</p><span class="tag">맞춤 견적 · 부품 상담</span></article>
+        <article class="card"><div class="ico">⚙</div><h3>컴퓨터 수리 · 점검</h3><p>부팅 불량, 속도 저하, 블루스크린, 부품 이상 등 컴퓨터 문제를 확인하고 해결 방향을 안내합니다.</p><span class="tag">고장 진단 · 부품 교체</span></article>
+        <article class="card"><div class="ico">↗</div><h3>업그레이드 · 설치</h3><p>SSD와 메모리 업그레이드, 운영체제 및 프로그램 설치 등 쾌적한 PC 환경을 지원합니다.</p><span class="tag">성능 개선 · 환경 설정</span></article>
+      </div>
+    </div>
+  </section>
+  <section class="section section-soft" id="about">
+    <div class="wrap split">
+      <div class="feature-panel"><div class="big">⌘</div><h3>복잡한 컴퓨터 고민,<br>알기 쉽게 안내합니다.</h3><p>어려운 용어보다 고객 입장에서 이해하기 쉬운 설명을 우선합니다.</p></div>
+      <div><div class="kicker">WHY HAPPY COMPUTER</div><h2>구매도 수리도<br>편안하게 상담하세요.</h2><p style="color:#667085">컴퓨터를 잘 몰라도 괜찮습니다. 어떤 작업을 하는지, 어떤 점이 불편한지 말씀해 주시면 필요한 선택지를 함께 살펴보겠습니다.</p>
+        <div class="checks"><div class="check"><b>✓</b><span><strong>용도에 맞는 구성</strong><br>불필요한 사양은 줄이고 필요한 성능에 집중합니다.</span></div><div class="check"><b>✓</b><span><strong>문제 원인부터 확인</strong><br>증상을 살펴보고 점검 및 수리 방향을 안내합니다.</span></div><div class="check"><b>✓</b><span><strong>상담부터 사후 관리까지</strong><br>구매 이후에도 편하게 문의할 수 있도록 돕습니다.</span></div></div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="process">
+    <div class="wrap"><div class="section-head"><div class="kicker">HOW IT WORKS</div><h2>이용 방법은 간단합니다</h2><p>문의 내용을 확인한 뒤 필요한 서비스를 안내해 드립니다.</p></div>
+      <div class="steps"><div class="step"><div class="num">STEP 01</div><h3>문의하기</h3><p>구매 목적이나 컴퓨터 증상을 편하게 알려주세요.</p></div><div class="step"><div class="num">STEP 02</div><h3>상담 및 점검</h3><p>필요한 사양이나 점검 항목, 예상 진행 방향을 안내합니다.</p></div><div class="step"><div class="num">STEP 03</div><h3>작업 진행</h3><p>내용을 확인하고 협의한 범위에 따라 작업을 진행합니다.</p></div></div>
+    </div>
+  </section>
+  <section class="section section-soft" id="contact">
+    <div class="wrap">
+      <div class="contact" style="margin-bottom:22px">
+        <div><div class="kicker" style="color:#91caff">CONTACT HAPPY COMPUTER</div><h2>컴퓨터 상담이 필요하신가요?</h2><p>해피닷컴으로 편하게 문의해 주세요.</p></div>
+        <a class="btn" href="https://map.naver.com/v5/search/전남%20장성군%20장성읍%20영천로%20185" target="_blank" rel="noopener">찾아오시는 길&nbsp; →</a>
+      </div>
+      <div class="cards">
+        <article class="card"><div class="ico">☏</div><h3>전화 상담</h3><p>전화번호는 추후 등록할 수 있습니다.</p><span class="tag">전화번호 준비 중</span></article>
+        <article class="card"><div class="ico">💬</div><h3>카카오톡 문의</h3><p>카카오톡 ID</p><strong style="display:inline-block;margin-top:8px;color:#172033;font-size:18px">dilosycy</strong><br><button type="button" onclick="navigator.clipboard.writeText('dilosycy').then(()=>alert('카카오톡 ID를 복사했습니다.'))" style="margin-top:12px;border:0;border-radius:9px;padding:10px 14px;background:#fee500;color:#241f00;font-weight:750;cursor:pointer">ID 복사하기</button></article>
+        <article class="card"><div class="ico">⌖</div><h3>사업장 주소</h3><p>전남 장성군 장성읍 영천로 185</p><a class="tag" href="https://map.naver.com/v5/search/전남%20장성군%20장성읍%20영천로%20185" target="_blank" rel="noopener">네이버 지도에서 보기 →</a></article>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap foot"><div><strong>해피닷컴</strong><div>컴퓨터 판매 · 조립PC · 수리 · 업그레이드</div><div class="notice">※ 실제 공개 전 전화번호 및 사업자 정보는 필요에 따라 추가해 주세요.</div></div><div>© 2026 HAPPY COMPUTER. All rights reserved.</div></div></footer>
+</body>
+</html>
